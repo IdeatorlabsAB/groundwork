@@ -328,4 +328,5 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Licence
 
 [Apache-2.0](LICENSE)
-<img width="911" height="224" alt="image" src="https://github.com/user-attachments/assets/cd304afc-78a6-40ae-ac6d-e028555646ac" />
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/ideatorlabsab-groundwork-1aswmh)](https://m8ven.ai/mcp/ideatorlabsab-groundwork-1aswmh?s=readme)
